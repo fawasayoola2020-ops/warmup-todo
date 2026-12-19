@@ -10,7 +10,7 @@ A multi-user Flask to-do application built for the African Technology Forum (ATF
 - **Testing:** Python `unittest` (`tests/test_items.py`, `tests/test_lists.py`)
 
 ## Hosting & Deployment
-- **Target:** Public HTTPS deployment on Render or Railway (pending live URL configuration from `main`).
+- **Live URL:** https://warmup-todo.onrender.com (Render Free web service; cold starts after idle periods can take up to ~1 minute). 
 - **Required environment variables:** `SECRET_KEY` (strong random value in production) and `DATABASE_URL` (if switching off local SQLite).
 
 ## Local Setup
