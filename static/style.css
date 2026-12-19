@@ -171,3 +171,102 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
+.dashboard-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.create-list-card,
+.list-card {
+  background: #ffffff;
+  border: 1px solid rgba(32, 53, 46, 0.12);
+  border-radius: 16px;
+  padding: 1.25rem;
+}
+
+.new-list-form,
+.add-item-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.lists-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.list-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.item-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid rgba(32, 53, 46, 0.08);
+}
+
+.danger-button {
+  background: #9e2a2b;
+  color: #ffffff;
+}
+.todo-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.todo-toggle input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  flex: 0 0 auto;
+  accent-color: #2c6e58;
+}
+
+.todo-toggle label {
+  margin: 0;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.item-row.is-done .todo-toggle label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.new-list-form button,
+.add-item-form button,
+.todo-delete button,
+.danger-button {
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(32, 53, 46, 0.16);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.new-list-form button,
+.add-item-form button {
+  background: #2c6e58;
+  color: #ffffff;
+  border-color: #2c6e58;
+}
